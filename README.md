@@ -36,9 +36,9 @@ The project demonstrates important C programming concepts, including structures,
 ```text
 Library-Management-System/
 │
-├── library.c
+├── lbms.c
 ├── README.md
-└── library.dat (created automatically)
+└── lbms.dat (created automatically)
 ```
 
 ## How to Run the Project
@@ -55,19 +55,19 @@ cd Library-Management-System
 
 ### 3. Compile the Program
 ```bash
-gcc library.c -o library
+gcc lbms.c -o lbms.exe
 ```
 
 ### 4. Run the Program
 
 **Windows:**
 ```bash
-.\library.exe
+.\lbms.exe
 ```
 
 **Linux:**
 ```bash
-./library
+./lbms
 ```
 
 ## Application Menu
